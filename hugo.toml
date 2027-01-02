@@ -8,3 +8,7 @@ summaryLength = 10
 
 [imaging]
   quality = 95
+
+[module.hugoVersion]
+  min = "0.155.0"
+  max = "0.155.99"
